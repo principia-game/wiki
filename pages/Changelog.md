@@ -4,17 +4,25 @@ For versions prior to the source code release, please see [[Old Changelog]].
 
 [toc]
 
-## 2026.12.XX (upcoming release)
+## 2026.12.18
 - Android: Replace a large amount of dialogs with Imgui-based dialogs from other platforms (too many to mention, see [Are we Imgui Yet?](https://principia-web.se/imgui/android) for a full list)
 - Add `world:set_bg(id)` LuaScript function
 - Make the sandbox menu object list customisable (`menu_objects.txt` in the game's data folder)
+- Allow the game's GUI font to scale much larger if needed
 - Add more options to the play menu dropdown
 - Allow closing Imgui dialogs by tapping outside of them on touchscreens
-- Allow the game's GUI font to scale much larger if needed
+- Add the Treasure Chest dialog on Android (uses the Imgui dialog)
+- Fix `this:prompt` LuaScript function on Android
+- Improve the Imgui color selection dialog
 - Fix postprocessing framebuffer not adjusting to window resize
+- Fix adventure controls overlay not disappearing
+- Fix crash when hovering over multiple level descriptions in the Open dialog
 - Fix crash when Robot Manager tries to control a robot that has been absorbed
+- Fix Active Display outputting NaN when there is only one symbol
+- Fix configuring the default oil amount in factory dialog
 - Fix incorrect counting of factory resources
 - Fix obscure hangs on older Android devices
+- Fix game crashing on older OpenGL versions (~2.1)
 - Experimental ARM64 builds for Linux and Windows
 - Fix level loader being broken on big endian
 
