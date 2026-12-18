@@ -85,6 +85,17 @@ Converts a global screen point to a local point.
 local sx, sy = world:get_screen_point(gsx, gsy)
 ```
 
+## `world:set_bg()`
+Added in **2026.12.18**
+
+Sets the background to the given ID. See [[Level Backgrounds]] for the IDs of each background in the game.
+
+This function will not recalculate the behaviour of world borders. This means that if you switch from a space background to an indoors background, the level borders will have no collision, and so on.
+
+```lua
+world:set_bg(id)
+```
+
 ## `world:set_bg_color()`
 Added in **1.5**
 
