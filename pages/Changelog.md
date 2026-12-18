@@ -5,6 +5,8 @@ For versions prior to the source code release, please see [[Old Changelog]].
 [toc]
 
 ## 2026.12.18
+**[News article](https://principia-web.se/news/37)** - **[Release](https://github.com/Bithack/principia/releases/tag/2026.12.18)**
+
 - Android: Replace a large amount of dialogs with Imgui-based dialogs from other platforms (too many to mention, see [Are we Imgui Yet?](https://principia-web.se/imgui/android) for a full list)
 - Add `world:set_bg(id)` LuaScript function
 - Make the sandbox menu object list customisable (`menu_objects.txt` in the game's data folder)
@@ -21,6 +23,7 @@ For versions prior to the source code release, please see [[Old Changelog]].
 - Fix Active Display outputting NaN when there is only one symbol
 - Fix configuring the default oil amount in factory dialog
 - Fix incorrect counting of factory resources
+- Fix graphics jittering on certain OpenGL ES devices
 - Fix obscure hangs on older Android devices
 - Fix game crashing on older OpenGL versions (~2.1)
 - Experimental ARM64 builds for Linux and Windows
