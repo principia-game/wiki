@@ -3,7 +3,7 @@ This page contains notes for developers who would be interested in porting Princ
 ## Dependencies
 The Principia codebase as a whole is written in a mix of C and C++. The C code requires a compiler that supports C99 and the C++ code requires a compiler that supports C++14. Any relatively recent version of GCC or Clang should be fine.
 
-Principia only supports little endian architecture targets. Big endian is completely untested and it is very likely that some parts of the code will break on a big endian target. Upstream contributions to improve big endian compatibility are appreciated.
+Principia should support both little endian and big endian architecture targets, but endian safety has not been thoroughly tested yet. Upstream contributions to improve big endian compatibility are appreciated.
 
 Principia uses SDL3 which takes care of most platform-dependent behaviour. If the platform you are porting to already has support in SDL3 then things should go very smoothly. If not then you may consider using or contributing to an SDL port for your platform, if it is not available in mainline SDL it may be unofficially maintained in a fork somewhere.
 
