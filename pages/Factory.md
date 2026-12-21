@@ -7,7 +7,7 @@
 
 This is where the adventure robot can create things in game. When the Factory is clicked, a menu pops up where you can select what objects to build.
 
-Most objects require oil, see the Oil Rig.
+Most objects require oil, see the [[Oil Rig]].
 
 ## Socket information
 - **`IN0`**: Add to queue
