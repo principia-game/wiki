@@ -7,7 +7,7 @@ In Principia 2026.06.06, the user data location was changed on Windows and Linux
 - **Windows**: `%APPDATA%\Principia` (`C:\Users\[username]\AppData\Roaming\Principia`)
 - **Linux**: `$XDG_DATA_DIR/principia` (default: `~/.local/share/principia`)
 - **Haiku OS**: Same as Linux
-- **macOS**: Unknown
+- **macOS**: `~/Library/Application Support/Bithack/Principia`
 - **Android**: `/storage/emulated/0/Android/data/com.bithack.principia/files/` (see [[Accessing Android Data Directory]])
 
 The user data can be stored portably on desktop platforms if the file `portable.txt` is present next to the Principia executable. In this case the user data will be stored in a folder called `userdata` next to the executable.

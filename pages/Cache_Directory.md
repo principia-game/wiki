@@ -2,7 +2,9 @@ As of Principia 2025.04.05, the game now has a separate directory for storing te
 
 ## Location for each platform
 - **Windows**: `%LOCALAPPDATA%\Principia`
-- **Linux**, **Haiku OS**, **macOS**: `$XDG_CACHE_DIR` (default `~/.cache/principia/`)
+- **Linux**: `$XDG_CACHE_DIR` (default `~/.cache/principia/`)
+- **Haiku OS**: Same as Linux
+- **macOS**: `~/Library/Caches/Principia`
 - **Android**: Scoped app cache directory
 - Portable: `cache`
 
