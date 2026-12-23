@@ -8,7 +8,7 @@ While the installer is to be preferred, the portable version is useful if you wa
 As the portable version doesn't make any changes to the system, attempting to play community levels by simply pressing a button on the community site will not work out of the box. You can use the bundled `register-protocol-handler.exe` tool to register the protocol handler for the current user, which does not require administrator rights.
 
 ## User data
-User data is stored in a `./userdata/` folder next to the executable, as compared to in `C:\Users\<username>\Principia\` with installer builds. This is controlled by the `portable.txt` file next to the executable. If you want data to be stored in the regular location then delete this file, and Principia will store user data like an installer build.
+User data is stored in a `userdata` folder next to the executable, as compared to in `%APPDATA%\Principia` with installer builds. This is controlled by the `portable.txt` file next to the executable. If you want data to be stored in the regular location then delete this file, and Principia will store user data like an installer build.
 
 ## Updating
 To update a portable build of Principia, simply extract the new version somewhere and move over your `userdata` folder from the old version's folder. You may now delete the old version's folder and replace it with the new one.
