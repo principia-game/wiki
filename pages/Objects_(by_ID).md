@@ -228,3 +228,4 @@ This is a list of objects by their object ID.
 |      223 |       DF | [[8-splitter]]           |
 |      224 |       E0 | [[Ladder Step]]          |
 |      225 |       E1 | [[Mini Spikebot]]        |
+|      226 |       E2 | [[Plastic Ball]]         |

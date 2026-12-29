@@ -16,6 +16,7 @@ These are the basic objects of the game.
 - [[Plastic Beam]]
 - [[Plastic Box]]
 - [[Plastic Polygon]]
+- [[Plastic Ball]]
 - [[Pixel]]
 - [[Block]]
 - [[Dummy]]
