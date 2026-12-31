@@ -41,7 +41,7 @@ Packaging Principia for your favourite Linux distribution or package method is v
 Let us know when you've done it so the package can be added to the downloads page.
 
 ## Why does my Antivirus/Windows say Principia is malicious?
-Because we do not have the money for a signing certificate (which costs a lot of $$$, recurring per year). Principia is not malware, and the builds available on the [download page](/download) are built from source by [Github Workflows](https://github.com/Bithack/principia/actions).
+Because we do not have the money for a signing certificate (which costs a lot of $$$, recurring per year). Principia is not malware, and the builds available on the [download page](/download) are built from source by [Github Actions](https://github.com/Bithack/principia/actions).
 
 The Windows installer is generally more likely to throw false positives than the portable version. If you are paranoid then you can download the portable version, extract it and scan the extracted game executable `principia.exe` which should give no results. The portable version can then be configured to become the exact same as an installed version of the game if you wish. See the [[Windows Portable]] page for more information.
 
