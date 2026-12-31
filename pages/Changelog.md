@@ -4,6 +4,17 @@ For versions prior to the source code release, please see [[Old Changelog]].
 
 [toc]
 
+## 202X.XX.XX (upcoming release)
+- New object: [[Plastic Ball]]
+- Android: Replace more dialogs with Imgui-based dialogs from other platforms
+- Add settings to configure border scroll
+- Add deleting savestates and multi-select objects from respective in-game dialog
+- Make game window resizable by default again
+- Fix colored space background being washed out with gamma correction on
+- Fix user data directory not being created if parent directories don't exist
+- Try to save the session cookie immediately after logging in to the community site
+- Multiple improvements to the macOS port, release stable macOS builds alongside other platforms
+
 ## 2026.12.18
 **[News article](https://principia-web.se/news/37)** - **[Release](https://github.com/Bithack/principia/releases/tag/2026.12.18)**
 
